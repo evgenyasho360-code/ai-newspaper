@@ -1,0 +1,181 @@
+{
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "weekday": "星期日",
+  "issueNo": "20261129",
+  "updatedAt": "11:53",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "产品",
+      "title": "AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/video-trainium3"
+    },
+    {
+      "time": "07:45",
+      "category": "研究",
+      "title": "AI 动态：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    },
+    {
+      "time": "08:15",
+      "category": "产品",
+      "title": "AI 动态：Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/training-swarms"
+    },
+    {
+      "time": "09:15",
+      "category": "模型",
+      "title": "AI 动态：AnyCam: Anything Can Represent Camera for Video Generation",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34944v1"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：Tracking Any Point with Agentic Visual Reasoning",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34943v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-11-27-1",
+      "category": "产品",
+      "priority": "lead",
+      "title": "AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "summary": "Hugging Face 博客发布了「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」。这条产品动态聚焦「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」。这条产品动态聚焦「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-11-26-2",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "summary": "Hugging Face 博客发布了「AI 动态：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon」。这项研究关注「AI 动态：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "Hugging Face 博客发布了「AI 动态：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon」。这项研究关注「AI 动态：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "readTime": "3 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-11-26-3",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "summary": "Hugging Face 博客发布了「AI 动态：Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference」。这条产品动态聚焦「AI 动态：Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference」。这条产品动态聚焦「AI 动态：Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-11-26-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "summary": "Hugging Face 博客发布了「AI 动态：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems」。这条模型动态围绕「AI 动态：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems」。这条模型动态围绕「AI 动态：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-11-25-5",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：AnyCam: Anything Can Represent Camera for Video Generation",
+      "summary": "arXiv发布了「AI 动态：AnyCam: Anything Can Represent Camera for Video Generation」。这条模型动态围绕「AI 动态：AnyCam: Anything Can Represent Camera for Video Generation」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：AnyCam: Anything Can Represent Camera for Video Generation」。这条模型动态围绕「AI 动态：AnyCam: Anything Can Represent Camera for Video Generation」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34944v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-25-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Tracking Any Point with Agentic Visual Reasoning",
+      "summary": "arXiv发布了「AI 动态：Tracking Any Point with Agentic Visual Reasoning」。这项研究关注「AI 动态：Tracking Any Point with Agentic Visual Reasoning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Tracking Any Point with Agentic Visual Reasoning」。这项研究关注「AI 动态：Tracking Any Point with Agentic Visual Reasoning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34943v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-25-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "summary": "arXiv发布了「AI 动态：Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning」。这项研究关注「AI 动态：Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning」。这项研究关注「AI 动态：Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34942v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-25-8",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Improving and Expanding Video Editing Capabilities Without Videos",
+      "summary": "arXiv发布了「AI 动态：Improving and Expanding Video Editing Capabilities Without Videos」。这条模型动态围绕「AI 动态：Improving and Expanding Video Editing Capabilities Without Videos」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Improving and Expanding Video Editing Capabilities Without Videos」。这条模型动态围绕「AI 动态：Improving and Expanding Video Editing Capabilities Without Videos」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34941v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    }
+  ]
+}
