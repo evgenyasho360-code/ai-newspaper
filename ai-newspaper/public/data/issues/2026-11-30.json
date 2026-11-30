@@ -1,0 +1,181 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "weekday": "星期一",
+  "issueNo": "20261130",
+  "updatedAt": "12:26",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36740v1"
+    },
+    {
+      "time": "07:45",
+      "category": "产品",
+      "title": "AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/video-trainium3"
+    },
+    {
+      "time": "08:15",
+      "category": "资本",
+      "title": "AI 动态：Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36734v1"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36732v1"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36731v1"
+    },
+    {
+      "time": "09:45",
+      "category": "政策",
+      "title": "AI 动态：Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36730v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-11-27-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+      "summary": "arXiv发布了「AI 动态：Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex」。这条模型动态围绕「AI 动态：Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex」。这条模型动态围绕「AI 动态：Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36740v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-27-2",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "summary": "Hugging Face 博客发布了「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」。这条产品动态聚焦「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」。这条产品动态聚焦「AI 动态：Taking Trainium3 to the Track: Generating Videos with LTX-2.5」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-11-26-3",
+      "category": "资本",
+      "priority": "feature",
+      "title": "AI 动态：Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "summary": "arXiv发布了「AI 动态：Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data」。这条资本动态聚焦「AI 动态：Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data」。这条资本动态聚焦「AI 动态：Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36734v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-26-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+      "summary": "arXiv发布了「AI 动态：MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning」。这项研究关注「AI 动态：MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning」。这项研究关注「AI 动态：MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36732v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-26-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?",
+      "summary": "arXiv发布了「AI 动态：W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?」。这项研究关注「AI 动态：W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?」。这项研究关注「AI 动态：W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36731v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-26-6",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "summary": "arXiv发布了「AI 动态：Eight weeks of stealth AI persuasion has little effect on political views: A field experiment」。这条政策动态围绕「AI 动态：Eight weeks of stealth AI persuasion has little effect on political views: A field experiment」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：Eight weeks of stealth AI persuasion has little effect on political views: A field experiment」。这条政策动态围绕「AI 动态：Eight weeks of stealth AI persuasion has little effect on political views: A field experiment」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36730v1",
+      "readTime": "4 分钟",
+      "impact": "低",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-26-7",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+      "summary": "arXiv发布了「AI 动态：Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not」。这条模型动态围绕「AI 动态：Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not」。这条模型动态围绕「AI 动态：Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36726v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-11-26-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget",
+      "summary": "arXiv发布了「AI 动态：Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget」。这项研究关注「AI 动态：Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget」。这项研究关注「AI 动态：Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.36724v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    }
+  ]
+}
