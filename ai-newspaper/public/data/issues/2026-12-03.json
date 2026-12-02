@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "weekday": "星期四",
+  "issueNo": "20261203",
+  "updatedAt": "02:24",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "time": "07:45",
+      "category": "产品",
+      "title": "AI 动态：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：Bringing dots to more people in ChatGPT",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：MARS: Segment Anything via Correspondence Matching",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02457v1"
+    },
+    {
+      "time": "09:15",
+      "category": "资本",
+      "title": "AI 动态：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02456v1"
+    },
+    {
+      "time": "09:45",
+      "category": "模型",
+      "title": "AI 动态：GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02454v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-02-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "Hugging Face 博客发布了「AI 动态：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」。这条模型动态围绕「AI 动态：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」。这条模型动态围绕「AI 动态：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-02-2",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+      "summary": "Hugging Face 博客发布了「AI 动态：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You」。这条产品动态聚焦「AI 动态：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You」。这条产品动态聚焦「AI 动态：EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-02-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Bringing dots to more people in ChatGPT",
+      "summary": "OpenAI 新闻发布了「AI 动态：Bringing dots to more people in ChatGPT」。这条模型动态围绕「AI 动态：Bringing dots to more people in ChatGPT」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Bringing dots to more people in ChatGPT」。这条模型动态围绕「AI 动态：Bringing dots to more people in ChatGPT」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-01-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：MARS: Segment Anything via Correspondence Matching",
+      "summary": "arXiv发布了「AI 动态：MARS: Segment Anything via Correspondence Matching」。这项研究关注「AI 动态：MARS: Segment Anything via Correspondence Matching」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：MARS: Segment Anything via Correspondence Matching」。这项研究关注「AI 动态：MARS: Segment Anything via Correspondence Matching」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02457v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-01-5",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "arXiv发布了「AI 动态：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents」。这条资本动态聚焦「AI 动态：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents」。这条资本动态聚焦「AI 动态：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-01-6",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "summary": "arXiv发布了「AI 动态：GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion」。这条模型动态围绕「AI 动态：GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion」。这条模型动态围绕「AI 动态：GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02454v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-01-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "summary": "arXiv发布了「AI 动态：CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models」。这项研究关注「AI 动态：CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models」。这项研究关注「AI 动态：CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02452v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-01-8",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+      "summary": "arXiv发布了「AI 动态：Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers」。这条模型动态围绕「AI 动态：Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers」。这条模型动态围绕「AI 动态：Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02451v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    }
+  ]
+}
