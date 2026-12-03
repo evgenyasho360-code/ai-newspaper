@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "weekday": "星期五",
+  "issueNo": "20261204",
+  "updatedAt": "06:14",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "time": "07:45",
+      "category": "模型",
+      "title": "AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：How we measure alignment",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：Pillsbury is rethinking access to its collective legal knowledge",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/business/customer-stories/pillsbury"
+    },
+    {
+      "time": "09:15",
+      "category": "产品",
+      "title": "AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.02471"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-03-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "Hugging Face 博客发布了「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」。这条模型动态围绕「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」。这条模型动态围绕「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "readTime": "3 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-03-2",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "OpenAI 新闻发布了「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」。这条模型动态围绕「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」。这条模型动态围绕「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-03-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：How we measure alignment",
+      "summary": "OpenAI 新闻发布了「AI 动态：How we measure alignment」。这条模型动态围绕「AI 动态：How we measure alignment」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：How we measure alignment」。这条模型动态围绕「AI 动态：How we measure alignment」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-03-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "OpenAI 新闻发布了「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」。这条模型动态围绕「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」。这条模型动态围绕「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-03-5",
+      "category": "产品",
+      "priority": "normal",
+      "title": "AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "Hugging Face 博客发布了「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」。这条产品动态聚焦「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」。这条产品动态聚焦「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-03-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "summary": "arXiv cs.AI发布了「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」。这项研究关注「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」。这项研究关注「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-03-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：A possible path towards intelligence",
+      "summary": "arXiv cs.AI发布了「AI 动态：A possible path towards intelligence」。这项研究关注「AI 动态：A possible path towards intelligence」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：A possible path towards intelligence」。这项研究关注「AI 动态：A possible path towards intelligence」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-03-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Language models as blind estimators of real-world health data",
+      "summary": "arXiv cs.AI发布了「AI 动态：Language models as blind estimators of real-world health data」。这项研究关注「AI 动态：Language models as blind estimators of real-world health data」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Language models as blind estimators of real-world health data」。这项研究关注「AI 动态：Language models as blind estimators of real-world health data」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
