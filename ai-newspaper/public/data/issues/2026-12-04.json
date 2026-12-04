@@ -3,141 +3,93 @@
   "date": "2026-12-04",
   "weekday": "星期五",
   "issueNo": "20261204",
-  "updatedAt": "06:14",
+  "updatedAt": "19:38",
   "briefing": [
     {
       "time": "07:15",
-      "category": "模型",
-      "title": "AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "source": "Hugging Face 博客",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
+      "category": "研究",
+      "title": "AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04372"
     },
     {
       "time": "07:45",
-      "category": "模型",
-      "title": "AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI 新闻",
-      "url": "https://openai.com/business/customer-stories/intuit"
+      "category": "政策",
+      "title": "AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04420"
     },
     {
       "time": "08:15",
-      "category": "模型",
-      "title": "AI 动态：How we measure alignment",
-      "source": "OpenAI 新闻",
-      "url": "https://openai.com/index/how-we-measure-alignment"
+      "category": "研究",
+      "title": "AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04441"
     },
     {
       "time": "08:45",
-      "category": "模型",
-      "title": "AI 动态：Pillsbury is rethinking access to its collective legal knowledge",
-      "source": "OpenAI 新闻",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
+      "category": "研究",
+      "title": "AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04464"
     },
     {
       "time": "09:15",
-      "category": "产品",
-      "title": "AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "source": "Hugging Face 博客",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      "category": "研究",
+      "title": "AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04470"
     },
     {
       "time": "09:45",
-      "category": "研究",
-      "title": "AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "category": "政策",
+      "title": "AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.02471"
+      "url": "https://arxiv.org/abs/2612.04538"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-03-1",
-      "category": "模型",
-      "priority": "lead",
-      "title": "AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Hugging Face 博客发布了「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」。这条模型动态围绕「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "body": "Hugging Face 博客发布了「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」。这条模型动态围绕「AI 动态：Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "source": "Hugging Face 博客",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "readTime": "3 分钟",
-      "impact": "中",
-      "tags": [
-        "模型",
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "2026-12-03-2",
-      "category": "模型",
-      "priority": "feature",
-      "title": "AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "OpenAI 新闻发布了「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」。这条模型动态围绕「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "body": "OpenAI 新闻发布了「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」。这条模型动态围绕「AI 动态：Intuit and OpenAI build NightFalcon to secure complex workflows」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "source": "OpenAI 新闻",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "readTime": "3 分钟",
-      "impact": "高",
-      "tags": [
-        "模型",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "2026-12-03-3",
-      "category": "模型",
-      "priority": "feature",
-      "title": "AI 动态：How we measure alignment",
-      "summary": "OpenAI 新闻发布了「AI 动态：How we measure alignment」。这条模型动态围绕「AI 动态：How we measure alignment」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "body": "OpenAI 新闻发布了「AI 动态：How we measure alignment」。这条模型动态围绕「AI 动态：How we measure alignment」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "source": "OpenAI 新闻",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "readTime": "3 分钟",
-      "impact": "低",
-      "tags": [
-        "模型",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "2026-12-03-4",
-      "category": "模型",
-      "priority": "normal",
-      "title": "AI 动态：Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "OpenAI 新闻发布了「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」。这条模型动态围绕「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "body": "OpenAI 新闻发布了「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」。这条模型动态围绕「AI 动态：Pillsbury is rethinking access to its collective legal knowledge」展开，重点影响模型能力、智能体执行或多模态体验。",
-      "source": "OpenAI 新闻",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "readTime": "3 分钟",
-      "impact": "低",
-      "tags": [
-        "模型",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "2026-12-03-5",
-      "category": "产品",
-      "priority": "normal",
-      "title": "AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "Hugging Face 博客发布了「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」。这条产品动态聚焦「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
-      "body": "Hugging Face 博客发布了「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」。这条产品动态聚焦「AI 动态：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
-      "source": "Hugging Face 博客",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "readTime": "3 分钟",
-      "impact": "高",
-      "tags": [
-        "产品",
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "2026-12-03-6",
+      "id": "2026-12-04-1",
       "category": "研究",
-      "priority": "normal",
-      "title": "AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "summary": "arXiv cs.AI发布了「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」。这项研究关注「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」，反映了 AI 论文、评测和方法探索的最新进展。",
-      "body": "arXiv cs.AI发布了「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」。这项研究关注「AI 动态：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "priority": "lead",
+      "title": "AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics",
+      "summary": "arXiv cs.AI发布了「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」。这项研究关注「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」。这项研究关注「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」，反映了 AI 论文、评测和方法探索的最新进展。",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.02471",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "readTime": "6 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-2",
+      "category": "政策",
+      "priority": "feature",
+      "title": "AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "summary": "arXiv cs.AI发布了「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」。这条政策动态围绕「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」。这条政策动态围绕「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "summary": "arXiv cs.AI发布了「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」。这项研究关注「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」。这项研究关注「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04441",
       "readTime": "5 分钟",
       "impact": "高",
       "tags": [
@@ -146,30 +98,78 @@
       ]
     },
     {
-      "id": "2026-12-03-7",
+      "id": "2026-12-04-4",
       "category": "研究",
       "priority": "normal",
-      "title": "AI 动态：A possible path towards intelligence",
-      "summary": "arXiv cs.AI发布了「AI 动态：A possible path towards intelligence」。这项研究关注「AI 动态：A possible path towards intelligence」，反映了 AI 论文、评测和方法探索的最新进展。",
-      "body": "arXiv cs.AI发布了「AI 动态：A possible path towards intelligence」。这项研究关注「AI 动态：A possible path towards intelligence」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "title": "AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "arXiv cs.AI发布了「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」。这项研究关注「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」。这项研究关注「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」，反映了 AI 论文、评测和方法探索的最新进展。",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.02533",
-      "readTime": "4 分钟",
-      "impact": "中",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "readTime": "5 分钟",
+      "impact": "高",
       "tags": [
         "研究",
         "arXiv cs.AI"
       ]
     },
     {
-      "id": "2026-12-03-8",
+      "id": "2026-12-04-5",
       "category": "研究",
       "priority": "normal",
-      "title": "AI 动态：Language models as blind estimators of real-world health data",
-      "summary": "arXiv cs.AI发布了「AI 动态：Language models as blind estimators of real-world health data」。这项研究关注「AI 动态：Language models as blind estimators of real-world health data」，反映了 AI 论文、评测和方法探索的最新进展。",
-      "body": "arXiv cs.AI发布了「AI 动态：Language models as blind estimators of real-world health data」。这项研究关注「AI 动态：Language models as blind estimators of real-world health data」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "title": "AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "summary": "arXiv cs.AI发布了「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」。这项研究关注「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」。这项研究关注「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」，反映了 AI 论文、评测和方法探索的最新进展。",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.02538",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-6",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "summary": "arXiv cs.AI发布了「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」。这条政策动态围绕「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」。这条政策动态围绕「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04538",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-7",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Intelligence as a Resource",
+      "summary": "arXiv cs.AI发布了「AI 动态：Intelligence as a Resource」。这条政策动态围绕「AI 动态：Intelligence as a Resource」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：Intelligence as a Resource」。这条政策动态围绕「AI 动态：Intelligence as a Resource」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04545",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "summary": "arXiv cs.AI发布了「AI 动态：TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents」。这项研究关注「AI 动态：TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents」。这项研究关注「AI 动态：TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04571",
       "readTime": "5 分钟",
       "impact": "高",
       "tags": [
