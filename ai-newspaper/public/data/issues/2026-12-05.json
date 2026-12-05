@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "weekday": "星期六",
+  "issueNo": "20261205",
+  "updatedAt": "12:39",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "产品",
+      "title": "AI 动态：Expanding AI access for California’s public servants",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "time": "07:45",
+      "category": "模型",
+      "title": "AI 动态：Ash: a leading Physical AI model built for the edge",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04372"
+    },
+    {
+      "time": "08:45",
+      "category": "政策",
+      "title": "AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04420"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04441"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04464"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-04-1",
+      "category": "产品",
+      "priority": "lead",
+      "title": "AI 动态：Expanding AI access for California’s public servants",
+      "summary": "OpenAI 新闻发布了「AI 动态：Expanding AI access for California’s public servants」。这条产品动态聚焦「AI 动态：Expanding AI access for California’s public servants」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "OpenAI 新闻发布了「AI 动态：Expanding AI access for California’s public servants」。这条产品动态聚焦「AI 动态：Expanding AI access for California’s public servants」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "产品",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-04-2",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Ash: a leading Physical AI model built for the edge",
+      "summary": "Hugging Face 博客发布了「AI 动态：Ash: a leading Physical AI model built for the edge」。这条模型动态围绕「AI 动态：Ash: a leading Physical AI model built for the edge」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Ash: a leading Physical AI model built for the edge」。这条模型动态围绕「AI 动态：Ash: a leading Physical AI model built for the edge」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "readTime": "3 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-04-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics",
+      "summary": "arXiv cs.AI发布了「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」。这项研究关注「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」。这项研究关注「AI 动态：Knowledge compression and reuse in AI and human contributions to mathematics」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "readTime": "6 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-4",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "summary": "arXiv cs.AI发布了「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」。这条政策动态围绕「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」。这条政策动态围绕「AI 动态：The Impossibility of Universal Alignment: What Must be Sacrificed?」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "summary": "arXiv cs.AI发布了「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」。这项研究关注「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」。这项研究关注「AI 动态：SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "arXiv cs.AI发布了「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」。这项研究关注「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」。这项研究关注「AI 动态：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "summary": "arXiv cs.AI发布了「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」。这项研究关注「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」。这项研究关注「AI 动态：TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-8",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "summary": "arXiv cs.AI发布了「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」。这条政策动态围绕「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」。这条政策动态围绕「AI 动态：BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04538",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
