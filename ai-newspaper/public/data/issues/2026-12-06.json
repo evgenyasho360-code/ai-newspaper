@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "weekday": "星期日",
+  "issueNo": "20261206",
+  "updatedAt": "12:11",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "time": "07:45",
+      "category": "产品",
+      "title": "AI 动态：Expanding AI access for California’s public servants",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：Ash: a leading Physical AI model built for the edge",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "time": "08:45",
+      "category": "产品",
+      "title": "AI 动态：Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "time": "09:15",
+      "category": "产品",
+      "title": "AI 动态：Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：Agentic Geometric Perception",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06322v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-05-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI 新闻发布了「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」。这条模型动态围绕「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」。这条模型动态围绕「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-04-2",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：Expanding AI access for California’s public servants",
+      "summary": "OpenAI 新闻发布了「AI 动态：Expanding AI access for California’s public servants」。这条产品动态聚焦「AI 动态：Expanding AI access for California’s public servants」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "OpenAI 新闻发布了「AI 动态：Expanding AI access for California’s public servants」。这条产品动态聚焦「AI 动态：Expanding AI access for California’s public servants」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "产品",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-04-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Ash: a leading Physical AI model built for the edge",
+      "summary": "Hugging Face 博客发布了「AI 动态：Ash: a leading Physical AI model built for the edge」。这条模型动态围绕「AI 动态：Ash: a leading Physical AI model built for the edge」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Ash: a leading Physical AI model built for the edge」。这条模型动态围绕「AI 动态：Ash: a leading Physical AI model built for the edge」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "readTime": "3 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-04-4",
+      "category": "产品",
+      "priority": "normal",
+      "title": "AI 动态：Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "OpenAI 新闻发布了「AI 动态：Sierra completes 3 months of work in 2 days with Codex」。这条产品动态聚焦「AI 动态：Sierra completes 3 months of work in 2 days with Codex」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "OpenAI 新闻发布了「AI 动态：Sierra completes 3 months of work in 2 days with Codex」。这条产品动态聚焦「AI 动态：Sierra completes 3 months of work in 2 days with Codex」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-04-5",
+      "category": "产品",
+      "priority": "normal",
+      "title": "AI 动态：Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Hugging Face 博客发布了「AI 动态：Welcome Qwen 4: Cutting-edge intelligence on-device」。这条产品动态聚焦「AI 动态：Welcome Qwen 4: Cutting-edge intelligence on-device」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Welcome Qwen 4: Cutting-edge intelligence on-device」。这条产品动态聚焦「AI 动态：Welcome Qwen 4: Cutting-edge intelligence on-device」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/qwen4",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-03-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Agentic Geometric Perception",
+      "summary": "arXiv发布了「AI 动态：Agentic Geometric Perception」。这项研究关注「AI 动态：Agentic Geometric Perception」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Agentic Geometric Perception」。这项研究关注「AI 动态：Agentic Geometric Perception」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-03-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Linear? Representation? Hypothesis?",
+      "summary": "arXiv发布了「AI 动态：Linear? Representation? Hypothesis?」。这项研究关注「AI 动态：Linear? Representation? Hypothesis?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Linear? Representation? Hypothesis?」。这项研究关注「AI 动态：Linear? Representation? Hypothesis?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06321v1",
+      "readTime": "4 分钟",
+      "impact": "低",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-03-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+      "summary": "arXiv发布了「AI 动态：EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture」。这项研究关注「AI 动态：EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture」。这项研究关注「AI 动态：EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06320v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    }
+  ]
+}
