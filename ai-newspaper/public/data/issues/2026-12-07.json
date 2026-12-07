@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "weekday": "星期一",
+  "issueNo": "20261207",
+  "updatedAt": "12:27",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "time": "07:45",
+      "category": "政策",
+      "title": "AI 动态：StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07985v1"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07984v1"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07983v1"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07981v1"
+    },
+    {
+      "time": "09:45",
+      "category": "政策",
+      "title": "AI 动态：AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07980v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-05-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI 新闻发布了「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」。这条模型动态围绕「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」。这条模型动态围绕「AI 动态：Joint statement from OpenAI and Anthropic on recent advances in cryptography」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-04-2",
+      "category": "政策",
+      "priority": "feature",
+      "title": "AI 动态：StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "summary": "arXiv发布了「AI 动态：StereoViT: Stereo Vision Transformer for Robust Robot Manipulation」。这条政策动态围绕「AI 动态：StereoViT: Stereo Vision Transformer for Robust Robot Manipulation」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：StereoViT: Stereo Vision Transformer for Robust Robot Manipulation」。这条政策动态围绕「AI 动态：StereoViT: Stereo Vision Transformer for Robust Robot Manipulation」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07985v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-04-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "summary": "arXiv发布了「AI 动态：Predicting Final Model Behavior with Function Coordinates is Feasible」。这项研究关注「AI 动态：Predicting Final Model Behavior with Function Coordinates is Feasible」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Predicting Final Model Behavior with Function Coordinates is Feasible」。这项研究关注「AI 动态：Predicting Final Model Behavior with Function Coordinates is Feasible」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07984v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-04-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "summary": "arXiv发布了「AI 动态：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction」。这条模型动态围绕「AI 动态：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction」。这条模型动态围绕「AI 动态：ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07983v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-04-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "summary": "arXiv发布了「AI 动态：PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding」。这项研究关注「AI 动态：PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding」。这项研究关注「AI 动态：PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07981v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-04-6",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "summary": "arXiv发布了「AI 动态：AOPSI: Assisted On-Policy Self-Improvement for World Action Models」。这条政策动态围绕「AI 动态：AOPSI: Assisted On-Policy Self-Improvement for World Action Models」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：AOPSI: Assisted On-Policy Self-Improvement for World Action Models」。这条政策动态围绕「AI 动态：AOPSI: Assisted On-Policy Self-Improvement for World Action Models」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07980v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-04-7",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "summary": "arXiv发布了「AI 动态：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models」。这条模型动态围绕「AI 动态：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models」。这条模型动态围绕「AI 动态：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07976v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-04-8",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+      "summary": "arXiv发布了「AI 动态：To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation」。这条资本动态聚焦「AI 动态：To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation」。这条资本动态聚焦「AI 动态：To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07968v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    }
+  ]
+}
