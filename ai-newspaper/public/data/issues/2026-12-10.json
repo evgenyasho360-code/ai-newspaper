@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "weekday": "星期四",
+  "issueNo": "20261210",
+  "updatedAt": "19:28",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "产品",
+      "title": "AI 动态：QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    {
+      "time": "07:45",
+      "category": "研究",
+      "title": "AI 动态：A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13797"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13798"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：SDGYM Benchmarking generative relational models for synthetic data generation",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13814"
+    },
+    {
+      "time": "09:15",
+      "category": "资本",
+      "title": "AI 动态：Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13878"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13894"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-10-1",
+      "category": "产品",
+      "priority": "lead",
+      "title": "AI 动态：QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "Hugging Face 博客发布了「AI 动态：QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU」。这条产品动态聚焦「AI 动态：QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU」。这条产品动态聚焦「AI 动态：QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-10-2",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "summary": "arXiv cs.AI发布了「AI 动态：A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation」。这项研究关注「AI 动态：A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation」。这项研究关注「AI 动态：A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "summary": "arXiv cs.AI发布了「AI 动态：Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations」。这项研究关注「AI 动态：Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations」。这项研究关注「AI 动态：Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "readTime": "6 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：SDGYM Benchmarking generative relational models for synthetic data generation",
+      "summary": "arXiv cs.AI发布了「AI 动态：SDGYM Benchmarking generative relational models for synthetic data generation」。这项研究关注「AI 动态：SDGYM Benchmarking generative relational models for synthetic data generation」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：SDGYM Benchmarking generative relational models for synthetic data generation」。这项研究关注「AI 动态：SDGYM Benchmarking generative relational models for synthetic data generation」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-5",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "summary": "arXiv cs.AI发布了「AI 动态：Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference」。这条资本动态聚焦「AI 动态：Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv cs.AI发布了「AI 动态：Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference」。这条资本动态聚焦「AI 动态：Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "summary": "arXiv cs.AI发布了「AI 动态：git-signoff: Bringing Human Accountability Back to Agent-Powered Research」。这项研究关注「AI 动态：git-signoff: Bringing Human Accountability Back to Agent-Powered Research」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：git-signoff: Bringing Human Accountability Back to Agent-Powered Research」。这项研究关注「AI 动态：git-signoff: Bringing Human Accountability Back to Agent-Powered Research」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "summary": "arXiv cs.AI发布了「AI 动态：ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum」。这项研究关注「AI 动态：ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum」。这项研究关注「AI 动态：ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "summary": "arXiv cs.AI发布了「AI 动态：PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?」。这项研究关注「AI 动态：PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?」。这项研究关注「AI 动态：PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
