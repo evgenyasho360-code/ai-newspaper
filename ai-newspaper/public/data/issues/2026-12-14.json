@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "weekday": "星期一",
+  "issueNo": "20261214",
+  "updatedAt": "18:56",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "资本",
+      "title": "AI 动态：Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17398"
+    },
+    {
+      "time": "07:45",
+      "category": "研究",
+      "title": "AI 动态：LLMs as Automated Trading Strategy Generators",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17405"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17422"
+    },
+    {
+      "time": "08:45",
+      "category": "政策",
+      "title": "AI 动态：Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17425"
+    },
+    {
+      "time": "09:15",
+      "category": "政策",
+      "title": "AI 动态：Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17446"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：Learning Reusable Partial-Order Skills from Agent Traces",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17451"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-14-1",
+      "category": "资本",
+      "priority": "lead",
+      "title": "AI 动态：Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "summary": "arXiv cs.AI发布了「AI 动态：Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem」。这条资本动态聚焦「AI 动态：Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv cs.AI发布了「AI 动态：Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem」。这条资本动态聚焦「AI 动态：Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "资本",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-2",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：LLMs as Automated Trading Strategy Generators",
+      "summary": "arXiv cs.AI发布了「AI 动态：LLMs as Automated Trading Strategy Generators」。这项研究关注「AI 动态：LLMs as Automated Trading Strategy Generators」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：LLMs as Automated Trading Strategy Generators」。这项研究关注「AI 动态：LLMs as Automated Trading Strategy Generators」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "arXiv cs.AI发布了「AI 动态：Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards」。这项研究关注「AI 动态：Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards」。这项研究关注「AI 动态：Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-4",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "arXiv cs.AI发布了「AI 动态：Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports」。这条政策动态围绕「AI 动态：Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports」。这条政策动态围绕「AI 动态：Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-5",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "summary": "arXiv cs.AI发布了「AI 动态：Proof-carrying hypothesis testing: certified statistical inference by AI」。这条政策动态围绕「AI 动态：Proof-carrying hypothesis testing: certified statistical inference by AI」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：Proof-carrying hypothesis testing: certified statistical inference by AI」。这条政策动态围绕「AI 动态：Proof-carrying hypothesis testing: certified statistical inference by AI」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Learning Reusable Partial-Order Skills from Agent Traces",
+      "summary": "arXiv cs.AI发布了「AI 动态：Learning Reusable Partial-Order Skills from Agent Traces」。这项研究关注「AI 动态：Learning Reusable Partial-Order Skills from Agent Traces」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Learning Reusable Partial-Order Skills from Agent Traces」。这项研究关注「AI 动态：Learning Reusable Partial-Order Skills from Agent Traces」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "summary": "arXiv cs.AI发布了「AI 动态：Who Said What? Decomposing Modality Information in Multimodal Chain of Thought」。这项研究关注「AI 动态：Who Said What? Decomposing Modality Information in Multimodal Chain of Thought」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Who Said What? Decomposing Modality Information in Multimodal Chain of Thought」。这项研究关注「AI 动态：Who Said What? Decomposing Modality Information in Multimodal Chain of Thought」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-14-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "summary": "arXiv cs.AI发布了「AI 动态：OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants」。这项研究关注「AI 动态：OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants」。这项研究关注「AI 动态：OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
