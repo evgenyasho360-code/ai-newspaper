@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "weekday": "星期四",
+  "issueNo": "20261217",
+  "updatedAt": "11:26",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "time": "07:45",
+      "category": "模型",
+      "title": "AI 动态：Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "time": "08:15",
+      "category": "产品",
+      "title": "AI 动态：Hugging Face Memo Series",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
+    {
+      "time": "08:45",
+      "category": "资本",
+      "title": "AI 动态：Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26367v1"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26362v1"
+    },
+    {
+      "time": "09:45",
+      "category": "政策",
+      "title": "AI 动态：Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26359v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-16-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Google DeepMind 博客发布了「AI 动态：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1」。这条模型动态围绕「AI 动态：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Google DeepMind 博客发布了「AI 动态：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1」。这条模型动态围绕「AI 动态：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "2026-12-16-2",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google DeepMind 博客发布了「AI 动态：Advancing frontier cyber defense with Gemini Titanium」。这条模型动态围绕「AI 动态：Advancing frontier cyber defense with Gemini Titanium」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Google DeepMind 博客发布了「AI 动态：Advancing frontier cyber defense with Gemini Titanium」。这条模型动态围绕「AI 动态：Advancing frontier cyber defense with Gemini Titanium」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "2026-12-16-3",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：Hugging Face Memo Series",
+      "summary": "Hugging Face 博客发布了「AI 动态：Hugging Face Memo Series」。这条产品动态聚焦「AI 动态：Hugging Face Memo Series」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Hugging Face Memo Series」。这条产品动态聚焦「AI 动态：Hugging Face Memo Series」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-16-4",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "summary": "arXiv发布了「AI 动态：Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies」。这条资本动态聚焦「AI 动态：Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies」。这条资本动态聚焦「AI 动态：Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26367v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-16-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
+      "summary": "arXiv发布了「AI 动态：EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance」。这项研究关注「AI 动态：EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance」。这项研究关注「AI 动态：EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26362v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-16-6",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+      "summary": "arXiv发布了「AI 动态：Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression」。这条政策动态围绕「AI 动态：Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression」。这条政策动态围绕「AI 动态：Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26359v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-16-7",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
+      "summary": "arXiv发布了「AI 动态：LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models」。这条模型动态围绕「AI 动态：LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models」。这条模型动态围绕「AI 动态：LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26357v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-16-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
+      "summary": "arXiv发布了「AI 动态：SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans」。这项研究关注「AI 动态：SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans」。这项研究关注「AI 动态：SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26353v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    }
+  ]
+}
