@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "weekday": "星期五",
+  "issueNo": "20261218",
+  "updatedAt": "10:37",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+    },
+    {
+      "time": "07:45",
+      "category": "产品",
+      "title": "AI 动态：Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：Global post-election report",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25152"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：Calibrating Agentic LLMs for Clinical Prediction",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25160"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-17-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "Hugging Face 博客发布了「AI 动态：Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents」。这条模型动态围绕「AI 动态：Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents」。这条模型动态围绕「AI 动态：Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-17-2",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "Hugging Face 博客发布了「AI 动态：Adding segmentation and text-free pointing to vLLM for Molmo 3」。这条产品动态聚焦「AI 动态：Adding segmentation and text-free pointing to vLLM for Molmo 3」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Adding segmentation and text-free pointing to vLLM for Molmo 3」。这条产品动态聚焦「AI 动态：Adding segmentation and text-free pointing to vLLM for Molmo 3」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-17-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Hugging Face 博客发布了「AI 动态：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch」。这条模型动态围绕「AI 动态：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Hugging Face 博客发布了「AI 动态：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch」。这条模型动态围绕「AI 动态：Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-17-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Global post-election report",
+      "summary": "OpenAI 新闻发布了「AI 动态：Global post-election report」。这条模型动态围绕「AI 动态：Global post-election report」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Global post-election report」。这条模型动态围绕「AI 动态：Global post-election report」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/global-post-election-report",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-17-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "arXiv cs.AI发布了「AI 动态：RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning」。这项研究关注「AI 动态：RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning」。这项研究关注「AI 动态：RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-17-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "arXiv cs.AI发布了「AI 动态：Calibrating Agentic LLMs for Clinical Prediction」。这项研究关注「AI 动态：Calibrating Agentic LLMs for Clinical Prediction」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Calibrating Agentic LLMs for Clinical Prediction」。这项研究关注「AI 动态：Calibrating Agentic LLMs for Clinical Prediction」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-17-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "summary": "arXiv cs.AI发布了「AI 动态：Does Performance on Educational Tasks Depend on LLMs' Math Ability?」。这项研究关注「AI 动态：Does Performance on Educational Tasks Depend on LLMs' Math Ability?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Does Performance on Educational Tasks Depend on LLMs' Math Ability?」。这项研究关注「AI 动态：Does Performance on Educational Tasks Depend on LLMs' Math Ability?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-17-8",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "summary": "arXiv cs.AI发布了「AI 动态：A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction」。这条政策动态围绕「AI 动态：A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction」。这条政策动态围绕「AI 动态：A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
