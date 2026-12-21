@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "weekday": "星期一",
+  "issueNo": "20261221",
+  "updatedAt": "10:29",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "研究",
+      "title": "AI 动态：Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "time": "07:45",
+      "category": "产品",
+      "title": "AI 动态：How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "time": "08:45",
+      "category": "产品",
+      "title": "AI 动态：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "time": "09:15",
+      "category": "模型",
+      "title": "AI 动态：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30031v1"
+    },
+    {
+      "time": "09:45",
+      "category": "模型",
+      "title": "AI 动态：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30028v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-18-1",
+      "category": "研究",
+      "priority": "lead",
+      "title": "AI 动态：Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI 新闻发布了「AI 动态：Staying in the loop: Measuring human oversight of agent-mediated AI research」。这项研究关注「AI 动态：Staying in the loop: Measuring human oversight of agent-mediated AI research」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "OpenAI 新闻发布了「AI 动态：Staying in the loop: Measuring human oversight of agent-mediated AI research」。这项研究关注「AI 动态：Staying in the loop: Measuring human oversight of agent-mediated AI research」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-18-2",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：How we built Intelligent UI in ChatGPT",
+      "summary": "OpenAI 新闻发布了「AI 动态：How we built Intelligent UI in ChatGPT」。这条产品动态聚焦「AI 动态：How we built Intelligent UI in ChatGPT」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "OpenAI 新闻发布了「AI 动态：How we built Intelligent UI in ChatGPT」。这条产品动态聚焦「AI 动态：How we built Intelligent UI in ChatGPT」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "产品",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-18-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "OpenAI 新闻发布了「AI 动态：Introducing GPT-Live-1.2 with full-duplex video」。这条模型动态围绕「AI 动态：Introducing GPT-Live-1.2 with full-duplex video」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Introducing GPT-Live-1.2 with full-duplex video」。这条模型动态围绕「AI 动态：Introducing GPT-Live-1.2 with full-duplex video」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-18-4",
+      "category": "产品",
+      "priority": "normal",
+      "title": "AI 动态：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Hugging Face 博客发布了「AI 动态：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters」。这条产品动态聚焦「AI 动态：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters」。这条产品动态聚焦「AI 动态：Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-18-5",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+      "summary": "arXiv发布了「AI 动态：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models」。这条模型动态围绕「AI 动态：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models」。这条模型动态围绕「AI 动态：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30031v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-18-6",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+      "summary": "arXiv发布了「AI 动态：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence」。这条模型动态围绕「AI 动态：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence」。这条模型动态围绕「AI 动态：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30028v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-18-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis",
+      "summary": "arXiv发布了「AI 动态：pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis」。这项研究关注「AI 动态：pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis」。这项研究关注「AI 动态：pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30026v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-18-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+      "summary": "arXiv发布了「AI 动态：Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?」。这项研究关注「AI 动态：Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?」。这项研究关注「AI 动态：Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30024v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    }
+  ]
+}
