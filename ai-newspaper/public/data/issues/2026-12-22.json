@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "weekday": "星期二",
+  "issueNo": "20261222",
+  "updatedAt": "12:04",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "产品",
+      "title": "AI 动态：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "time": "07:45",
+      "category": "产品",
+      "title": "AI 动态：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：Introducing OpenAI Voyager",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "time": "09:15",
+      "category": "模型",
+      "title": "AI 动态：The next generation of game development",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "time": "09:45",
+      "category": "资本",
+      "title": "AI 动态：Consilient persona induction from observed behaviour for user simulation by language models",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29581"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-21-1",
+      "category": "产品",
+      "priority": "lead",
+      "title": "AI 动态：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Hugging Face 博客发布了「AI 动态：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters」。这条产品动态聚焦「AI 动态：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters」。这条产品动态聚焦「AI 动态：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "readTime": "3 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-21-2",
+      "category": "产品",
+      "priority": "feature",
+      "title": "AI 动态：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "Hugging Face 博客发布了「AI 动态：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano」。这条产品动态聚焦「AI 动态：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "Hugging Face 博客发布了「AI 动态：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano」。这条产品动态聚焦「AI 动态：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "Hugging Face 博客",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "产品",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "2026-12-21-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Introducing OpenAI Voyager",
+      "summary": "OpenAI 新闻发布了「AI 动态：Introducing OpenAI Voyager」。这条模型动态围绕「AI 动态：Introducing OpenAI Voyager」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：Introducing OpenAI Voyager」。这条模型动态围绕「AI 动态：Introducing OpenAI Voyager」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/voyager",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-21-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "OpenAI 新闻发布了「AI 动态：GPT-Ada helps physicists make progress on decades-old problems」。这条模型动态围绕「AI 动态：GPT-Ada helps physicists make progress on decades-old problems」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：GPT-Ada helps physicists make progress on decades-old problems」。这条模型动态围绕「AI 动态：GPT-Ada helps physicists make progress on decades-old problems」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-21-5",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：The next generation of game development",
+      "summary": "OpenAI 新闻发布了「AI 动态：The next generation of game development」。这条模型动态围绕「AI 动态：The next generation of game development」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：The next generation of game development」。这条模型动态围绕「AI 动态：The next generation of game development」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-21-6",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：Consilient persona induction from observed behaviour for user simulation by language models",
+      "summary": "arXiv cs.AI发布了「AI 动态：Consilient persona induction from observed behaviour for user simulation by language models」。这条资本动态聚焦「AI 动态：Consilient persona induction from observed behaviour for user simulation by language models」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv cs.AI发布了「AI 动态：Consilient persona induction from observed behaviour for user simulation by language models」。这条资本动态聚焦「AI 动态：Consilient persona induction from observed behaviour for user simulation by language models」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "资本",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-21-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "summary": "arXiv cs.AI发布了「AI 动态：NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use」。这项研究关注「AI 动态：NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use」。这项研究关注「AI 动态：NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-21-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "summary": "arXiv cs.AI发布了「AI 动态：Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves」。这项研究关注「AI 动态：Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves」。这项研究关注「AI 动态：Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
