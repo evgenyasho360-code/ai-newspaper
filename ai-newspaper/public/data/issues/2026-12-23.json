@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "weekday": "星期三",
+  "issueNo": "20261223",
+  "updatedAt": "11:31",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "time": "07:45",
+      "category": "模型",
+      "title": "AI 动态：Bringing real-time security oversight to AI agents",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "time": "08:15",
+      "category": "政策",
+      "title": "AI 动态：An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36641v1"
+    },
+    {
+      "time": "09:15",
+      "category": "模型",
+      "title": "AI 动态：Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36639v1"
+    },
+    {
+      "time": "09:45",
+      "category": "政策",
+      "title": "AI 动态：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36638v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-22-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "OpenAI 新闻发布了「AI 动态：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra」。这条模型动态围绕「AI 动态：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "OpenAI 新闻发布了「AI 动态：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra」。这条模型动态围绕「AI 动态：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-22-2",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind 博客发布了「AI 动态：Bringing real-time security oversight to AI agents」。这条模型动态围绕「AI 动态：Bringing real-time security oversight to AI agents」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Google DeepMind 博客发布了「AI 动态：Bringing real-time security oversight to AI agents」。这条模型动态围绕「AI 动态：Bringing real-time security oversight to AI agents」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "2026-12-22-3",
+      "category": "政策",
+      "priority": "feature",
+      "title": "AI 动态：An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI 新闻发布了「AI 动态：An update on OpenAI’s approach to safety cases」。这条政策动态围绕「AI 动态：An update on OpenAI’s approach to safety cases」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "OpenAI 新闻发布了「AI 动态：An update on OpenAI’s approach to safety cases」。这条政策动态围绕「AI 动态：An update on OpenAI’s approach to safety cases」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "OpenAI 新闻",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "2026-12-22-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
+      "summary": "arXiv发布了「AI 动态：DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space」。这条模型动态围绕「AI 动态：DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space」。这条模型动态围绕「AI 动态：DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36641v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-22-5",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
+      "summary": "arXiv发布了「AI 动态：Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets」。这条模型动态围绕「AI 动态：Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets」。这条模型动态围绕「AI 动态：Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36639v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-22-6",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+      "summary": "arXiv发布了「AI 动态：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization」。这条政策动态围绕「AI 动态：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization」。这条政策动态围绕「AI 动态：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36638v1",
+      "readTime": "5 分钟",
+      "impact": "低",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-22-7",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+      "summary": "arXiv发布了「AI 动态：Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces」。这条模型动态围绕「AI 动态：Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces」。这条模型动态围绕「AI 动态：Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36633v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-22-8",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+      "summary": "arXiv发布了「AI 动态：Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus」。这条政策动态围绕「AI 动态：Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus」。这条政策动态围绕「AI 动态：Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36631v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    }
+  ]
+}
