@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "weekday": "星期四",
+  "issueNo": "20261224",
+  "updatedAt": "11:37",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "研究",
+      "title": "AI 动态：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38866v1"
+    },
+    {
+      "time": "07:45",
+      "category": "模型",
+      "title": "AI 动态：Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38864v1"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38862v1"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38860v1"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38857v1"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38854v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-23-1",
+      "category": "研究",
+      "priority": "lead",
+      "title": "AI 动态：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "summary": "arXiv发布了「AI 动态：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?」。这项研究关注「AI 动态：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?」。这项研究关注「AI 动态：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38866v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-2",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation",
+      "summary": "arXiv发布了「AI 动态：Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation」。这条模型动态围绕「AI 动态：Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation」。这条模型动态围绕「AI 动态：Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38864v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "summary": "arXiv发布了「AI 动态：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series」。这项研究关注「AI 动态：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series」。这项研究关注「AI 动态：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38862v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "summary": "arXiv发布了「AI 动态：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses」。这项研究关注「AI 动态：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses」。这项研究关注「AI 动态：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38860v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection",
+      "summary": "arXiv发布了「AI 动态：EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection」。这项研究关注「AI 动态：EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection」。这项研究关注「AI 动态：EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38857v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research",
+      "summary": "arXiv发布了「AI 动态：RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research」。这项研究关注「AI 动态：RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research」。这项研究关注「AI 动态：RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38854v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "summary": "arXiv发布了「AI 动态：SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution」。这项研究关注「AI 动态：SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution」。这项研究关注「AI 动态：SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38845v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-23-8",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning",
+      "summary": "arXiv发布了「AI 动态：DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning」。这条模型动态围绕「AI 动态：DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning」。这条模型动态围绕「AI 动态：DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38838v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    }
+  ]
+}
