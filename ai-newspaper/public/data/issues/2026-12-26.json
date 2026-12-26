@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "issueNo": "20261226",
+  "updatedAt": "11:16",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "资本",
+      "title": "AI 动态：(Why) Are AI Models Dishonest?",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37768"
+    },
+    {
+      "time": "07:45",
+      "category": "研究",
+      "title": "AI 动态：Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37838"
+    },
+    {
+      "time": "08:15",
+      "category": "政策",
+      "title": "AI 动态：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37840"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37875"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：Rethinking Abstraction in AI",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37879"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37882"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-25-1",
+      "category": "资本",
+      "priority": "lead",
+      "title": "AI 动态：(Why) Are AI Models Dishonest?",
+      "summary": "arXiv cs.AI发布了「AI 动态：(Why) Are AI Models Dishonest?」。这条资本动态聚焦「AI 动态：(Why) Are AI Models Dishonest?」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv cs.AI发布了「AI 动态：(Why) Are AI Models Dishonest?」。这条资本动态聚焦「AI 动态：(Why) Are AI Models Dishonest?」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-2",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv cs.AI发布了「AI 动态：Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems」。这项研究关注「AI 动态：Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems」。这项研究关注「AI 动态：Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-3",
+      "category": "政策",
+      "priority": "feature",
+      "title": "AI 动态：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv cs.AI发布了「AI 动态：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs」。这条政策动态围绕「AI 动态：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs」。这条政策动态围绕「AI 动态：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "arXiv cs.AI发布了「AI 动态：MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading」。这项研究关注「AI 动态：MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading」。这项研究关注「AI 动态：MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Rethinking Abstraction in AI",
+      "summary": "arXiv cs.AI发布了「AI 动态：Rethinking Abstraction in AI」。这项研究关注「AI 动态：Rethinking Abstraction in AI」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Rethinking Abstraction in AI」。这项研究关注「AI 动态：Rethinking Abstraction in AI」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "summary": "arXiv cs.AI发布了「AI 动态：From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models」。这项研究关注「AI 动态：From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models」。这项研究关注「AI 动态：From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "summary": "arXiv cs.AI发布了「AI 动态：Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override」。这项研究关注「AI 动态：Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv cs.AI发布了「AI 动态：Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override」。这项研究关注「AI 动态：Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv cs.AI"
+      ]
+    },
+    {
+      "id": "2026-12-25-8",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：Reveal Policies in Diffusion Language Models",
+      "summary": "arXiv cs.AI发布了「AI 动态：Reveal Policies in Diffusion Language Models」。这条政策动态围绕「AI 动态：Reveal Policies in Diffusion Language Models」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv cs.AI发布了「AI 动态：Reveal Policies in Diffusion Language Models」。这条政策动态围绕「AI 动态：Reveal Policies in Diffusion Language Models」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "政策",
+        "arXiv cs.AI"
+      ]
+    }
+  ]
+}
