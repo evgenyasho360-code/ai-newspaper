@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "weekday": "星期一",
+  "issueNo": "20261228",
+  "updatedAt": "11:07",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "time": "07:45",
+      "category": "政策",
+      "title": "AI 动态：Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41457v1"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41456v1"
+    },
+    {
+      "time": "08:45",
+      "category": "模型",
+      "title": "AI 动态：WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41455v1"
+    },
+    {
+      "time": "09:15",
+      "category": "资本",
+      "title": "AI 动态：WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41454v1"
+    },
+    {
+      "time": "09:45",
+      "category": "模型",
+      "title": "AI 动态：StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41453v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-27-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind 博客发布了「AI 动态：Dedicated cryptanalysis safeguards for Gemini」。这条模型动态围绕「AI 动态：Dedicated cryptanalysis safeguards for Gemini」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Google DeepMind 博客发布了「AI 动态：Dedicated cryptanalysis safeguards for Gemini」。这条模型动态围绕「AI 动态：Dedicated cryptanalysis safeguards for Gemini」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "2026-12-24-2",
+      "category": "政策",
+      "priority": "feature",
+      "title": "AI 动态：Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "summary": "arXiv发布了「AI 动态：Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions」。这条政策动态围绕「AI 动态：Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions」。这条政策动态围绕「AI 动态：Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41457v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-24-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "summary": "arXiv发布了「AI 动态：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction」。这条模型动态围绕「AI 动态：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction」。这条模型动态围绕「AI 动态：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41456v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-24-4",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "arXiv发布了「AI 动态：WorldShop: Training-Free Scene Editing for Interactive World Models」。这条模型动态围绕「AI 动态：WorldShop: Training-Free Scene Editing for Interactive World Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：WorldShop: Training-Free Scene Editing for Interactive World Models」。这条模型动态围绕「AI 动态：WorldShop: Training-Free Scene Editing for Interactive World Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-24-5",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "arXiv发布了「AI 动态：WAM Beats VLA on Most Tasks in a Controlled Comparison」。这条资本动态聚焦「AI 动态：WAM Beats VLA on Most Tasks in a Controlled Comparison」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：WAM Beats VLA on Most Tasks in a Controlled Comparison」。这条资本动态聚焦「AI 动态：WAM Beats VLA on Most Tasks in a Controlled Comparison」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-24-6",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "summary": "arXiv发布了「AI 动态：StreamFork: Ultra-Fast Parallel Streaming Video Reasoning」。这条模型动态围绕「AI 动态：StreamFork: Ultra-Fast Parallel Streaming Video Reasoning」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：StreamFork: Ultra-Fast Parallel Streaming Video Reasoning」。这条模型动态围绕「AI 动态：StreamFork: Ultra-Fast Parallel Streaming Video Reasoning」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41453v1",
+      "readTime": "4 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-24-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "arXiv发布了「AI 动态：RSIBench: Can AI Agents Improve Their Own Harnesses?」。这项研究关注「AI 动态：RSIBench: Can AI Agents Improve Their Own Harnesses?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：RSIBench: Can AI Agents Improve Their Own Harnesses?」。这项研究关注「AI 动态：RSIBench: Can AI Agents Improve Their Own Harnesses?」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-24-8",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+      "summary": "arXiv发布了「AI 动态：RGBX-SR: RGB-Guided Intrinsic Super-Resolution」。这条模型动态围绕「AI 动态：RGBX-SR: RGB-Guided Intrinsic Super-Resolution」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：RGBX-SR: RGB-Guided Intrinsic Super-Resolution」。这条模型动态围绕「AI 动态：RGBX-SR: RGB-Guided Intrinsic Super-Resolution」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41449v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    }
+  ]
+}
