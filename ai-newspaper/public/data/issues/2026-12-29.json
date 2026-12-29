@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "issueNo": "20261229",
+  "updatedAt": "12:49",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "time": "07:45",
+      "category": "资本",
+      "title": "AI 动态：TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43015v1"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43014v1"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43013v1"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43010v1"
+    },
+    {
+      "time": "09:45",
+      "category": "研究",
+      "title": "AI 动态：TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43007v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-27-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind 博客发布了「AI 动态：Dedicated cryptanalysis safeguards for Gemini」。这条模型动态围绕「AI 动态：Dedicated cryptanalysis safeguards for Gemini」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "Google DeepMind 博客发布了「AI 动态：Dedicated cryptanalysis safeguards for Gemini」。这条模型动态围绕「AI 动态：Dedicated cryptanalysis safeguards for Gemini」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "readTime": "3 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "2026-12-26-2",
+      "category": "资本",
+      "priority": "feature",
+      "title": "AI 动态：TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+      "summary": "arXiv发布了「AI 动态：TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation」。这条资本动态聚焦「AI 动态：TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation」。这条资本动态聚焦「AI 动态：TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43015v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-26-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+      "summary": "arXiv发布了「AI 动态：Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss」。这项研究关注「AI 动态：Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss」。这项研究关注「AI 动态：Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43014v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-26-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "summary": "arXiv发布了「AI 动态：Spatio-Temporal Transformers For Long Term NDVI Prediction」。这项研究关注「AI 动态：Spatio-Temporal Transformers For Long Term NDVI Prediction」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Spatio-Temporal Transformers For Long Term NDVI Prediction」。这项研究关注「AI 动态：Spatio-Temporal Transformers For Long Term NDVI Prediction」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43013v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-26-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators",
+      "summary": "arXiv发布了「AI 动态：What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators」。这项研究关注「AI 动态：What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators」。这项研究关注「AI 动态：What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43010v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-26-6",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "summary": "arXiv发布了「AI 动态：TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution」。这项研究关注「AI 动态：TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution」。这项研究关注「AI 动态：TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43007v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-26-7",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+      "summary": "arXiv发布了「AI 动态：Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models」。这条模型动态围绕「AI 动态：Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models」。这条模型动态围绕「AI 动态：Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43002v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-26-8",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
+      "summary": "arXiv发布了「AI 动态：HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression」。这条资本动态聚焦「AI 动态：HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression」。这条资本动态聚焦「AI 动态：HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42997v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    }
+  ]
+}
