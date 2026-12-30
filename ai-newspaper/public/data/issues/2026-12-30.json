@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "weekday": "星期三",
+  "issueNo": "20261230",
+  "updatedAt": "11:40",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46459v1"
+    },
+    {
+      "time": "07:45",
+      "category": "研究",
+      "title": "AI 动态：MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46454v1"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46453v1"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46452v1"
+    },
+    {
+      "time": "09:15",
+      "category": "研究",
+      "title": "AI 动态：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46448v1"
+    },
+    {
+      "time": "09:45",
+      "category": "政策",
+      "title": "AI 动态：AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46445v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-29-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution",
+      "summary": "arXiv发布了「AI 动态：DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution」。这条模型动态围绕「AI 动态：DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution」。这条模型动态围绕「AI 动态：DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46459v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-2",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing",
+      "summary": "arXiv发布了「AI 动态：MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing」。这项研究关注「AI 动态：MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing」。这项研究关注「AI 动态：MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46454v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+      "summary": "arXiv发布了「AI 动态：Obstacle Shape Optimization with Differentiable Voronoi Mesher」。这项研究关注「AI 动态：Obstacle Shape Optimization with Differentiable Voronoi Mesher」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Obstacle Shape Optimization with Differentiable Voronoi Mesher」。这项研究关注「AI 动态：Obstacle Shape Optimization with Differentiable Voronoi Mesher」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46453v1",
+      "readTime": "4 分钟",
+      "impact": "低",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+      "summary": "arXiv发布了「AI 动态：RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization」。这项研究关注「AI 动态：RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization」。这项研究关注「AI 动态：RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46452v1",
+      "readTime": "5 分钟",
+      "impact": "低",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-5",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+      "summary": "arXiv发布了「AI 动态：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors」。这项研究关注「AI 动态：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors」。这项研究关注「AI 动态：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46448v1",
+      "readTime": "5 分钟",
+      "impact": "低",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-6",
+      "category": "政策",
+      "priority": "normal",
+      "title": "AI 动态：AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering",
+      "summary": "arXiv发布了「AI 动态：AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering」。这条政策动态围绕「AI 动态：AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering」展开，关系到 AI 治理、安全和产业落地边界。",
+      "body": "arXiv发布了「AI 动态：AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering」。这条政策动态围绕「AI 动态：AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering」展开，关系到 AI 治理、安全和产业落地边界。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46445v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "政策",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-7",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+      "summary": "arXiv发布了「AI 动态：RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps」。这条模型动态围绕「AI 动态：RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps」。这条模型动态围绕「AI 动态：RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46444v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-29-8",
+      "category": "产品",
+      "priority": "normal",
+      "title": "AI 动态：Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+      "summary": "arXiv发布了「AI 动态：Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation」。这条产品动态聚焦「AI 动态：Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "body": "arXiv发布了「AI 动态：Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation」。这条产品动态聚焦「AI 动态：Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation」，体现 AI 工具、平台或工作流正在进入更具体的使用场景。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46439v1",
+      "readTime": "5 分钟",
+      "impact": "低",
+      "tags": [
+        "产品",
+        "arXiv"
+      ]
+    }
+  ]
+}
