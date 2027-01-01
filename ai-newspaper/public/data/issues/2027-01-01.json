@@ -1,0 +1,181 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "weekday": "星期五",
+  "issueNo": "20270101",
+  "updatedAt": "11:56",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50274v1"
+    },
+    {
+      "time": "07:45",
+      "category": "研究",
+      "title": "AI 动态：Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50269v1"
+    },
+    {
+      "time": "08:15",
+      "category": "研究",
+      "title": "AI 动态：Cross-modal drifting",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50266v1"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50264v1"
+    },
+    {
+      "time": "09:15",
+      "category": "模型",
+      "title": "AI 动态：ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50263v1"
+    },
+    {
+      "time": "09:45",
+      "category": "模型",
+      "title": "AI 动态：ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50262v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-31-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+      "summary": "arXiv发布了「AI 动态：TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion」。这条模型动态围绕「AI 动态：TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion」。这条模型动态围绕「AI 动态：TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50274v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-2",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+      "summary": "arXiv发布了「AI 动态：Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach」。这项研究关注「AI 动态：Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach」。这项研究关注「AI 动态：Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50269v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-3",
+      "category": "研究",
+      "priority": "feature",
+      "title": "AI 动态：Cross-modal drifting",
+      "summary": "arXiv发布了「AI 动态：Cross-modal drifting」。这项研究关注「AI 动态：Cross-modal drifting」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Cross-modal drifting」。这项研究关注「AI 动态：Cross-modal drifting」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50266v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "summary": "arXiv发布了「AI 动态：Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen」。这项研究关注「AI 动态：Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen」。这项研究关注「AI 动态：Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50264v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-5",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+      "summary": "arXiv发布了「AI 动态：ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies」。这条模型动态围绕「AI 动态：ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies」。这条模型动态围绕「AI 动态：ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50263v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-6",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "summary": "arXiv发布了「AI 动态：ZYT-MoBoT-0.5: A Generalist Robot Mobility System」。这条模型动态围绕「AI 动态：ZYT-MoBoT-0.5: A Generalist Robot Mobility System」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：ZYT-MoBoT-0.5: A Generalist Robot Mobility System」。这条模型动态围绕「AI 动态：ZYT-MoBoT-0.5: A Generalist Robot Mobility System」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50262v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：CHAT: Automated, constrained and hard-label attacks on tabular models",
+      "summary": "arXiv发布了「AI 动态：CHAT: Automated, constrained and hard-label attacks on tabular models」。这项研究关注「AI 动态：CHAT: Automated, constrained and hard-label attacks on tabular models」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：CHAT: Automated, constrained and hard-label attacks on tabular models」。这项研究关注「AI 动态：CHAT: Automated, constrained and hard-label attacks on tabular models」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50258v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks",
+      "summary": "arXiv发布了「AI 动态：Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks」。这项研究关注「AI 动态：Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks」。这项研究关注「AI 动态：Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50257v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    }
+  ]
+}
