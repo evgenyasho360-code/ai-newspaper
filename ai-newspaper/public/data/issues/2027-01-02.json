@@ -1,0 +1,181 @@
+{
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "issueNo": "20270102",
+  "updatedAt": "11:37",
+  "briefing": [
+    {
+      "time": "07:15",
+      "category": "模型",
+      "title": "AI 动态：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51199v1"
+    },
+    {
+      "time": "07:45",
+      "category": "模型",
+      "title": "AI 动态：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51197v1"
+    },
+    {
+      "time": "08:15",
+      "category": "模型",
+      "title": "AI 动态：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51192v1"
+    },
+    {
+      "time": "08:45",
+      "category": "研究",
+      "title": "AI 动态：Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51184v1"
+    },
+    {
+      "time": "09:15",
+      "category": "模型",
+      "title": "AI 动态：Clio: Long Video Generation with Memory Caching",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51179v1"
+    },
+    {
+      "time": "09:45",
+      "category": "资本",
+      "title": "AI 动态：Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51173v1"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-31-1",
+      "category": "模型",
+      "priority": "lead",
+      "title": "AI 动态：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "summary": "arXiv发布了「AI 动态：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins」。这条模型动态围绕「AI 动态：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins」。这条模型动态围绕「AI 动态：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51199v1",
+      "readTime": "4 分钟",
+      "impact": "低",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-2",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "summary": "arXiv发布了「AI 动态：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene」。这条模型动态围绕「AI 动态：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene」。这条模型动态围绕「AI 动态：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51197v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-3",
+      "category": "模型",
+      "priority": "feature",
+      "title": "AI 动态：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "summary": "arXiv发布了「AI 动态：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models」。这条模型动态围绕「AI 动态：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models」。这条模型动态围绕「AI 动态：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51192v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-4",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "arXiv发布了「AI 动态：Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior」。这项研究关注「AI 动态：Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior」。这项研究关注「AI 动态：Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-5",
+      "category": "模型",
+      "priority": "normal",
+      "title": "AI 动态：Clio: Long Video Generation with Memory Caching",
+      "summary": "arXiv发布了「AI 动态：Clio: Long Video Generation with Memory Caching」。这条模型动态围绕「AI 动态：Clio: Long Video Generation with Memory Caching」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "body": "arXiv发布了「AI 动态：Clio: Long Video Generation with Memory Caching」。这条模型动态围绕「AI 动态：Clio: Long Video Generation with Memory Caching」展开，重点影响模型能力、智能体执行或多模态体验。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51179v1",
+      "readTime": "4 分钟",
+      "impact": "中",
+      "tags": [
+        "模型",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-6",
+      "category": "资本",
+      "priority": "normal",
+      "title": "AI 动态：Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "summary": "arXiv发布了「AI 动态：Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)」。这条资本动态聚焦「AI 动态：Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "body": "arXiv发布了「AI 动态：Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)」。这条资本动态聚焦「AI 动态：Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)」，体现 AI 公司、基础设施和商业化方向的变化。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51173v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "资本",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-7",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：Cross-solver multibody modelling and verification with language-model agents",
+      "summary": "arXiv发布了「AI 动态：Cross-solver multibody modelling and verification with language-model agents」。这项研究关注「AI 动态：Cross-solver multibody modelling and verification with language-model agents」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：Cross-solver multibody modelling and verification with language-model agents」。这项研究关注「AI 动态：Cross-solver multibody modelling and verification with language-model agents」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51172v1",
+      "readTime": "5 分钟",
+      "impact": "高",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "2026-12-31-8",
+      "category": "研究",
+      "priority": "normal",
+      "title": "AI 动态：High-dimensional Bayesian Inversion with Black-box Simulators",
+      "summary": "arXiv发布了「AI 动态：High-dimensional Bayesian Inversion with Black-box Simulators」。这项研究关注「AI 动态：High-dimensional Bayesian Inversion with Black-box Simulators」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "body": "arXiv发布了「AI 动态：High-dimensional Bayesian Inversion with Black-box Simulators」。这项研究关注「AI 动态：High-dimensional Bayesian Inversion with Black-box Simulators」，反映了 AI 论文、评测和方法探索的最新进展。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51164v1",
+      "readTime": "5 分钟",
+      "impact": "中",
+      "tags": [
+        "研究",
+        "arXiv"
+      ]
+    }
+  ]
+}
